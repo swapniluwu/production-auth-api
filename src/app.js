@@ -33,6 +33,15 @@ if (process.env.NODE_ENV === "development") {
 
 app.use("/api/v1/auth", authRoutes);
 
+// Health Check root route
+app.get("/", (req, res) => {
+  res.status(200).json({
+    success: true,
+    message: "🚀 Production Authentication API is running",
+    version: "1.0.0",
+  });
+});
+
 // Not Found Middleware
 app.use(notFound);
 
