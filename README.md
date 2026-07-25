@@ -5,6 +5,15 @@ A production-grade Authentication & Authorization REST API built with **Node.js*
 This project demonstrates how modern backend authentication systems are designed, including JWT authentication, Refresh Token Rotation, Email Verification, Password Reset, Role-Based Access Control (RBAC), Rate Limiting, and secure cookie handling.
 
 ---
+## 🚀 Live Demo
+
+**Base URL**
+
+```text
+https://production-auth-api.onrender.com
+```
+
+---
 
 # ⭐ Project Highlights
 
@@ -420,6 +429,8 @@ User
 
 # 📌 API Endpoints
 
+For the API Endpoints section, use the deployed base URL in examples:
+
 | Method | Endpoint | Description |
 |---------|----------|-------------|
 | POST | `/api/v1/auth/register` | Register User |
@@ -431,6 +442,8 @@ User
 | GET | `/api/v1/auth/verify-email` | Verify Email |
 | POST | `/api/v1/auth/forgot-password` | Send Password Reset Email |
 | POST | `/api/v1/auth/reset-password` | Reset Password |
+
+for example : POST https://production-auth-api.onrender.com/api/v1/auth/register
 
 ---
 
